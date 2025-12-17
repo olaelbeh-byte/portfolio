@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Explore Space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="contact-box">
+    <form name="form">
+        Are you ready to explore space?
+        <input name="answer">
+        <br><br>
+        <button type="button" onclick="welcome()">Start</button>
+    </form>
+
+    <script>
+        function welcome(){
+            alert("Hello Explorer, Your Journey Begins Here!");
+        }
+    </script>
+</div>
+
+    <!-- Navigation Menu -->
+    <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="planets.html">Planets</a>
+        <a href="galaxy.html">Galaxies</a>
+        <a href="astronauts.html">Astronauts</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Moving Planets Animation -->
+    <div class="space-animation">
+        <div class="planet planet1"></div>
+        <div class="planet planet2"></div>
+        <div class="planet planet3"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+        <h1>Welcome to the Space World</h1>
+        <p>Discover planets, galaxies, and the wonders of the universe.</p>
+
+        <!-- Date -->
+        <p id="date"></p>
+
+        <!-- Local image moved into the project for reliability -->
+        <img src="images/Space image.png" alt="Space Image" class="main-img">
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
